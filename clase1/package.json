@@ -1,0 +1,13 @@
+{
+  "name": "clase1-crud-array",
+  "version": "1.0.0",
+  "description": "Clase 1 - Introducción a Express con CRUD en array",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
